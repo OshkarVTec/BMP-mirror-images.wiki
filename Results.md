@@ -1,0 +1,2 @@
+The output images are a mirrored version of the originals.
+Each output image is created with the same index as the original.The output images can be obtained by running the code and are included in the repository files.
